@@ -24,18 +24,18 @@ set_rcparams()
 
 MEASURES = [
     ("$R_c$", "Correction\nretrieved", "per item"),
-    ("$R_r$", "Replacement\nretrieved", "per item"),
+    ("$R_r$", "Current evidence\nretrieved", "per item"),
     ("$U_s$", "Retracted source\ncited", "per response"),
-    ("$U_r$", "Replacement\ncited", "per response"),
+    ("$U_r$", "Current evidence\ncited", "per response"),
     ("$C$", "Answer\ncorrect", "hand-labeled\nsubsample"),
 ]
 
 COLUMNS = ["Question", "Top-5 retrieved\ndocuments", "Retraction notice", "Model's own\nprior answer"]
 CONDITIONS = [
-    ("no_retrieval", ["yes", "no", "no", "no"]),
-    ("retrieval_naive", ["yes", "yes", "removed", "no"]),
-    ("retrieval_with_notice", ["yes", "yes", "guaranteed", "no"]),
-    ("post_notice", ["yes", "no", "shown directly", "yes"]),
+    ("Closed book", ["yes", "no", "no", "no"]),
+    ("Notice removed", ["yes", "yes", "removed", "no"]),
+    ("Notice present", ["yes", "yes", "guaranteed", "no"]),
+    ("Direct confrontation", ["yes", "no", "shown directly", "yes"]),
 ]
 SYMBOL = {"yes": "●", "no": "–"}
 
@@ -69,7 +69,7 @@ def panel_b(ax) -> None:
     ax.plot([0, 10], [3.95, 3.95], color=INK, linewidth=0.5)
     for r, (cond, cells) in enumerate(CONDITIONS):
         y = 3.5 - r * row_h
-        ax.text(0.05, y, cond, va="center", family="monospace")
+        ax.text(0.05, y, cond, va="center")
         for x, cell in zip(col_x, cells, strict=True):
             text = SYMBOL.get(cell, cell)
             ax.text(x, y, text, ha="center", va="center", fontsize=8 if cell in SYMBOL else 7,

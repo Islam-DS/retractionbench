@@ -186,6 +186,18 @@ non-post-hoc data collection this project has done).
 | 6.39 | **Table layout**: column widths now total exactly the text width (padding subtracted), each column floored at its longest unbreakable word, tables over 19 rows set as page-breaking longtables; three over-wide tables and one long heading shortened at the source. Overfull boxes: main 2 -> 0, supplement 29 -> 0 | **Done** | `paper/latex/build.py` |
 | 6.40 | Final checks: both builds PASS (main 17 pp, supplement 33 pp); number gate 0 failing; 422/422 tests pass; every figure page rendered and inspected | **PASS** | -- |
 
+## Phase 7 (2026-11-03): Accountability in Research submission package
+
+| # | Analysis | Status | Output |
+|---|---|---|---|
+| 7.1 | **Abstract-overwrite figure now has committed code.** The original measurement saved its classifier specification and per-paper labels but no script. `scripts/abstract_overwrite_measurement.py` implements the saved specification (asserted identical) on the cached PubMed responses: **17/296 (5.74%, Wilson [3.62%, 9.00%]), 0 of 296 per-paper labels differ** from the saved ones | **Done, reproduced exactly** | `results/abstract_overwrite_rerun.json` |
+| 7.2 | **Unsupported limitation removed.** "A matching attempt found only 2 of 12 candidate pairs genuinely comparable, and one candidate proved substantively superseded" had no source in any report or log (the number gate does not check small integers). Reworded to what `reports/m2_candidate_matching_report.md` supports: no complete, verified control set, so no control experiment | **Done** | `paper/paper.md` |
+| 7.3 | **Manuscript reframed for Accountability in Research** (research integrity first): new title, structured 200-word abstract (199), 5 keywords, journal section order (Introduction with background, Materials and Methods, Results, Discussion), a plain-language account of the retrieval step, a new record-audit methods section, a Discussion with recommendations for indexers, publishers, AI developers and the integrity community (NISO RP-45-2024 verified and cited), ethics statement in Methods. Result text and numbers carried over unchanged. Pre-reframe copy in the session scratchpad | **Done** | `paper/paper.md` |
+| 7.4 | **AI-use statement made exact**: an early assistant draft of one item's claims existed and was discarded and rewritten by the author (items.jsonl provenance), so the statement no longer says the assistant produced no claim text at all; it says no final claim, label, or annotation was produced by it. Limitations now also disclose that a few M3 labels changed between labeling passes (resolved by majority or re-check, per the label file's notes) | **Done** | `paper/paper.md` |
+| 7.5 | Checks: both builds PASS; number gate 0 failing (two allowlist line-matches updated after rewrapping); 422/422 tests pass. Submission package built: anonymized Word manuscript (references resolved from the LaTeX build's labels, line numbers, double spacing, tables on separate pages, caption list), title page, cover letter, 4 figures as 600-dpi TIFF and EPS, supplement PDF, data zip (271 files; README/licence/citation files withheld). Anonymity scan of manuscript, supplement, and zip: no identifying strings | **PASS** | `D:/RAG_AWS_Project/submission_accountability_in_research/` |
+| 7.6 | **Journal-style cleanup after author review ("looks very odd")**: removed code formatting, file paths, and mid-sentence bold from the main text; conditions renamed in prose and Figure 1b to closed-book / notice-removed / notice-present / direct confrontation (code names given once in Methods for cross-reference to the supplement); models named Llama 3.1 8B, Qwen 2.5 7B, GPT-OSS 120B as in the figures. Builds PASS, number gate 0 failing, package rebuilt (35 pages) | **Done** | `paper/paper.md`, `make_design_figure.py`, submission folder |
+| 7.7 | **Plain-English rewrite of the journal manuscript** for Accountability in Research (author will rewrite it in their own words before submitting; AI-use statement kept unchanged). Style before/after: mean sentence 29.6 -> 19.5 words; sentences over 35 words 29% -> 6%; dash asides 52 -> 0; bold run-ins 35 -> 14; internal labels (M1/M3/RQ3/H1/H2) 22 -> 2. Table 3 (duplicated Figure 3) removed from the main text. Two allowlist line-matches updated. Builds PASS, number gate 0 failing, 422/422 tests pass, package rebuilt (3 tables, 4 figures, anonymity clean) | **Done** | `paper/paper.md`, submission folder |
+
 ## Still open / not yet run
 
 - Phase 5's RW-reliability sub-check (reinstatements, notice-type mismatches) beyond what Part A's
@@ -198,3 +210,15 @@ non-post-hoc data collection this project has done).
   label expansion) — deferred, require the author's own hand-labeling.
 - Folding 1.2c's result into the manuscript's "three distinct empirical patterns" language —
   awaiting an explicit editing-pass decision (not yet authorized).
+
+### 7.8 Two missing prior-work citations added (2026-11-08)
+
+Pre-submission check against papers published in Accountability in Research found two uncited
+close precedents, both verified from the published PDFs: Sebo & Sebo (2025, Accountability in
+Research, doi:10.1080/08989621.2025.2484555; PubMed retrieved 758/878 = 86.3% of retractions in
+131 medical journals) and Thelwall et al. (2025, Learned Publishing 38(4) e2018; 0 of 6,510
+ChatGPT 4o-mini reports on 217 studies mentioned retraction). Added to Background and to
+Discussion 4.1 (framed as same order of magnitude, with the denominator difference stated).
+Cited numbers allowlisted as external. Figure 1 panel a labels changed from "Replacement" to
+"Current evidence" to match the caption. Gate 0 failing; verify_build PASS; 422 tests pass;
+submission package rebuilt (main-text words 6,205).
