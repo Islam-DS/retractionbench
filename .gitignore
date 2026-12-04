@@ -12,6 +12,8 @@ data/interim/eval/*
 !data/interim/eval/faithfulness_check_nli.json
 !data/interim/eval/correctness_labeling_key.json
 !data/interim/eval/m3_labeling_key.json
+!data/interim/eval/intrarater_*.json
+!data/interim/eval/intrarater_worksheet_*.csv
 !data/interim/phase5_part_b_raw_responses_v2.jsonl
 !data/interim/phase5_scaled_sample.json
 !data/interim/phase5_scaled_sample_v1_contaminated.json

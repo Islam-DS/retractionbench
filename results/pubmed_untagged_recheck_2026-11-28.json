@@ -1,0 +1,302 @@
+{
+  "summary": {
+    "checked_at_utc": "2026-11-27T19:10:29+00:00",
+    "source": "data/interim/tier1_candidates_final3_verified.csv",
+    "rule": "'Retracted Publication' in ESummary pubtype (same rule as the original audit)",
+    "n_previously_untagged": 24,
+    "n_now_tagged": 0,
+    "n_still_untagged": 24,
+    "n_lookup_error": 0
+  },
+  "papers": [
+    {
+      "pmid": "14583953",
+      "doi": "10.1002/14651858.CD002766",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "rw_retraction_date": "2016-09-01",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "16856030",
+      "doi": "10.1002/14651858.CD004125.pub2",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "rw_retraction_date": "2017-07-17",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "19959915",
+      "doi": "10.1007/BF03324916",
+      "journal": "Aging Clinical and Experimental Research",
+      "rw_retraction_date": "2018-06-05",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "22696330",
+      "doi": "10.1002/14651858.CD002766.pub2",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "rw_retraction_date": "2016-09-01",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "25069726",
+      "doi": "10.1002/14651858.CD002766.pub3",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "rw_retraction_date": "2016-09-01",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "26658572",
+      "doi": "10.1007/s00167-015-3909-9",
+      "journal": "Knee Surgery, Sports Traumatology, Arthroscopy: Official Journal of the ESSKA",
+      "rw_retraction_date": "2016-10-01",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Retraction Notice"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "26955437",
+      "doi": "10.4314/mmj.v27i4.7",
+      "journal": "Malawi Medical Journal: the Journal of Medical Association of Malawi",
+      "rw_retraction_date": "2019-10-23",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "27098397",
+      "doi": "10.1002/cbin.10615",
+      "journal": "Cell Biology International",
+      "rw_retraction_date": "2017-07-24",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Retraction Notice"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "27140910",
+      "doi": "10.1002/14651858.CD002766.pub4",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "rw_retraction_date": "2016-09-01",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "27294218",
+      "doi": "10.29252/ijrm.14.3.193",
+      "journal": "International Journal of Reproductive Biomedicine",
+      "rw_retraction_date": "2023-01-09",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "27552401",
+      "doi": "10.1002/14651858.CD002766.pub5",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "rw_retraction_date": "2016-09-01",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "28226403",
+      "doi": "10.1111/papr.12567",
+      "journal": "Pain Practice: The Official Journal of World Institute of Pain",
+      "rw_retraction_date": "2017-09-01",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "28395637",
+      "doi": "10.1080/14397595.2017.1304857",
+      "journal": "Modern Rheumatology",
+      "rw_retraction_date": "2020-01-02",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Retraction Notice"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "28617973",
+      "doi": "10.1111/ppe.12371",
+      "journal": "Paediatric and Perinatal Epidemiology",
+      "rw_retraction_date": "2017-09-20",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "29438490",
+      "doi": "10.1093/jb/mvy028",
+      "journal": "Journal of Biochemistry",
+      "rw_retraction_date": "2018-05-15",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "30267080",
+      "doi": "10.1001/jamaoncol.2018.4070",
+      "journal": "JAMA Oncology",
+      "rw_retraction_date": "2019-04-25",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Comparative Study",
+        "Journal Article",
+        "Observational Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "30688986",
+      "doi": "10.1001/jamainternmed.2018.5394",
+      "journal": "JAMA Internal Medicine",
+      "rw_retraction_date": "2021-01-19",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "31415103",
+      "doi": "10.1002/clc.23246",
+      "journal": "Clinical Cardiology",
+      "rw_retraction_date": "2020-03-17",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "31563928",
+      "doi": "unavailable",
+      "journal": "The New Zealand Medical Journal",
+      "rw_retraction_date": "2019-09-25",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "32946583",
+      "doi": "10.1093/qjmed/hcaa271",
+      "journal": "QJM: An International Journal of Medicine",
+      "rw_retraction_date": "2020-12-14",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "37940041",
+      "doi": "10.1016/j.jogc.2023.102264",
+      "journal": "Journal of Obstetrics and Gynaecology Canada",
+      "rw_retraction_date": "2024-09-26",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "39566682",
+      "doi": "10.1016/j.ajcnut.2024.11.014",
+      "journal": "The American Journal of Clinical Nutrition",
+      "rw_retraction_date": "2024-11-19",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "39906865",
+      "doi": "10.1016/j.heliyon.2025.e41707",
+      "journal": "Heliyon",
+      "rw_retraction_date": "2026-01-22",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    },
+    {
+      "pmid": "6522427",
+      "doi": "10.1016/0091-3057(84)90154-0",
+      "journal": "Pharmacology Biochemistry and Behavior",
+      "rw_retraction_date": "2026-04-23",
+      "tagged_now": false,
+      "pubtypes_now": [
+        "Journal Article"
+      ],
+      "lookup_error": null
+    }
+  ]
+}

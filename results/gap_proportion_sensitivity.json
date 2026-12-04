@@ -1,0 +1,36 @@
+{
+  "status": "post hoc sensitivity analyses (2026-12); not prespecified",
+  "overlap_pmids": [
+    "25069726",
+    "27546094",
+    "31236364"
+  ],
+  "overlap_gap_cases": [
+    "25069726"
+  ],
+  "excluding_overlap": {
+    "random_k": 15,
+    "random_n": 295,
+    "random_pct": 5.084745762711865,
+    "difference_pp": 3.0233623453962437,
+    "difference_ci95_pp": [
+      -1.0483127725649724,
+      7.195394231842345
+    ],
+    "fisher_p": 0.18443029924081628
+  },
+  "design_weighted_random": {
+    "estimate_pct": 5.5613119304053305,
+    "ci95_pct": [
+      3.2241032489053745,
+      8.063526291150302
+    ],
+    "unweighted_pct": 5.369127516778524,
+    "method": "stratum weights N_h/n_h by retraction year; stratified bootstrap, 10,000, seed 42"
+  },
+  "curated_strict_corroboration_sources": {
+    "publisher_crossref_only": 5,
+    "pubmed_text_and_publisher_crossref": 3,
+    "pubmed_text_only": 2
+  }
+}

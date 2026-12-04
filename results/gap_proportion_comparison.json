@@ -1,0 +1,22 @@
+{
+  "curated": {
+    "k": 24,
+    "n": 296,
+    "p": 0.08108108108108109
+  },
+  "random": {
+    "k": 16,
+    "n": 298,
+    "p": 0.053691275167785234
+  },
+  "difference_pp": 2.738980591329585,
+  "difference_ci95_pp": [
+    -1.363100884096565,
+    6.938897785300593
+  ],
+  "ci_method": "Newcombe (1998) hybrid score, method 10",
+  "fisher_exact_two_sided_p": 0.19415210357918247,
+  "fisher_odds_ratio": 1.5551470588235294,
+  "status": "post hoc (added after review feedback, 2026-12); not prespecified",
+  "caveat": "curated pool is a screened candidate pool, not a probability sample"
+}

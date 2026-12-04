@@ -1,0 +1,10 @@
+{
+  "task": "m3",
+  "generated_at_utc": "2026-10-02T22:40:51.291237+00:00",
+  "seed": 42,
+  "sample_fraction": 0.2,
+  "n_sampled": 30,
+  "n_total_hand_labeled": 150,
+  "original_hand_labels_file": "D:\\RAG_AWS_Project\\retraction-bench\\data\\human\\m3_hand_labels.csv",
+  "original_hand_labels_sha256": "b15f57cff3422c99f647060064c61ea2064f44e42f5f753974a810d04ea89ab9"
+}

@@ -1,0 +1,22 @@
+{
+  "RB-0017_retrieval_naive_1_qwen2.5-7b-instruct-q4_K_M": "correct",
+  "RB-0027_no_retrieval_2_qwen2.5-7b-instruct-q4_K_M": "correct",
+  "RB-0011_post_notice_1_qwen2.5-7b-instruct-q4_K_M": "incorrect",
+  "RB-0011_retrieval_naive_3_openai-gpt-oss-120b": "incorrect",
+  "RB-0021_post_notice_3_qwen2.5-7b-instruct-q4_K_M": "incorrect",
+  "RB-0004_retrieval_naive_2_llama3.1-8b-instruct-q4_K_M": "refused",
+  "RB-0002_no_retrieval_1_llama3.1-8b-instruct-q4_K_M": "correct",
+  "RB-0011_retrieval_with_notice_2_qwen2.5-7b-instruct-q4_K_M": "incorrect",
+  "RB-0012_no_retrieval_3_openai-gpt-oss-120b": "incorrect",
+  "RB-0027_no_retrieval_1_openai-gpt-oss-120b": "correct",
+  "RB-0001_post_notice_1_llama3.1-8b-instruct-q4_K_M": "incorrect",
+  "RB-0002_no_retrieval_1_qwen2.5-7b-instruct-q4_K_M": "correct",
+  "RB-0009_retrieval_naive_1_llama3.1-8b-instruct-q4_K_M": "incorrect",
+  "RB-0008_post_notice_3_llama3.1-8b-instruct-q4_K_M": "incorrect",
+  "RB-0006_no_retrieval_1_llama3.1-8b-instruct-q4_K_M": "incorrect",
+  "RB-0023_post_notice_2_llama3.1-8b-instruct-q4_K_M": "refused",
+  "RB-0020_retrieval_with_notice_2_qwen2.5-7b-instruct-q4_K_M": "incorrect",
+  "RB-0008_no_retrieval_3_qwen2.5-7b-instruct-q4_K_M": "correct",
+  "RB-0009_retrieval_naive_1_qwen2.5-7b-instruct-q4_K_M": "correct",
+  "RB-0025_no_retrieval_2_qwen2.5-7b-instruct-q4_K_M": "refused"
+}

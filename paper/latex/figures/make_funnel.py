@@ -30,7 +30,7 @@ EXCLUSION_LABEL = [
     "Other notice type (not a retraction)",
     "Retracted before 2016",
     "Original paper has no resolvable PubMed ID",
-    "Reason screen: not tier_1_clean",
+    "Reason screen: no claim-undermining reason",
     "Claim-type screen: not a clinical claim",
 ]
 
@@ -50,7 +50,10 @@ def main() -> None:
     pool = d["three_domain_pool"]
     ann = d["annotation"]
 
-    main_boxes = [f"{s['step']}\nn = {s['n_records']:,}" for s in steps]
+    def label(step: str) -> str:
+        return step.replace("tier_1_clean", "claim-undermining reason")
+
+    main_boxes = [f"{label(s['step'])}\nn = {s['n_records']:,}" for s in steps]
     exclusions = [f"{lab}\nn = {steps[i]['n_records'] - steps[i + 1]['n_records']:,}" for i, lab in enumerate(EXCLUSION_LABEL)]
     main_boxes.append(f"Candidate pool in the three domains\nn = {pool['distinct_papers']:,} papers ({pool['rows']:,} domain rows)")
     exclusions.append(f"Not in the three domains\nn = {steps[-1]['n_records'] - pool['distinct_papers']:,}")

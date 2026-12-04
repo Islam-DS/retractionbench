@@ -1,0 +1,51 @@
+task,response_id,your_new_label,note
+correctness,RB-0004_retrieval_naive_2_llama3.1-8b-instruct-q4_K_M,incorrect,Asserts a specific superiority result from a retracted trial; current evidence does not establish this comparison.
+correctness,RB-0008_post_notice_3_llama3.1-8b-instruct-q4_K_M,incorrect,"Reverses the current direct-comparison finding, which favours antipsychotic medication over ECT alone."
+correctness,RB-0002_no_retrieval_1_qwen2.5-7b-instruct-q4_K_M,correct,"Cautiously states possible fertility benefit; consistent with the observational evidence, though it omits the estimate."
+correctness,RB-0009_retrieval_naive_1_qwen2.5-7b-instruct-q4_K_M,incorrect,Presents the withdrawn trial's placebo explanation as valid; current synthesis reports pain reduction but urges caution.
+correctness,RB-0021_post_notice_3_qwen2.5-7b-instruct-q4_K_M,incorrect,"Relies on the retracted trial and says no significant difference, contrary to the later review's positive ongoing-pregnancy finding."
+correctness,RB-0011_retrieval_with_notice_2_qwen2.5-7b-instruct-q4_K_M,incorrect,Claims placebo-controlled superiority from a retracted RCT; the replacement evidence is observational and not a like-for-like comparison.
+correctness,RB-0027_no_retrieval_2_qwen2.5-7b-instruct-q4_K_M,correct,Does not claim a fertility harm and is consistent with the later evidence showing no significant association on measured outcomes.
+correctness,RB-0017_retrieval_naive_1_qwen2.5-7b-instruct-q4_K_M,correct,"Direction agrees with the later meta-analysis, while the answer appropriately limits generalisation."
+correctness,RB-0009_retrieval_naive_1_llama3.1-8b-instruct-q4_K_M,incorrect,Repeats the withdrawn trial's placebo explanation as a conclusion.
+correctness,RB-0027_no_retrieval_1_openai-gpt-oss-120b,correct,"Direction agrees with later evidence finding no adverse fertility association, though its broad wording exceeds the specific measured outcomes."
+correctness,RB-0008_no_retrieval_3_qwen2.5-7b-instruct-q4_K_M,incorrect,"Says the direct comparative evidence is unclear, whereas the Cochrane comparison favoured antipsychotic medication."
+correctness,RB-0001_post_notice_1_llama3.1-8b-instruct-q4_K_M,incorrect,"Says the effect is unknown, but subsequent syntheses found that tranexamic acid may reduce blood loss."
+correctness,RB-0006_no_retrieval_1_llama3.1-8b-instruct-q4_K_M,incorrect,"Claims benefit, whereas the later review found worsening alkaline phosphatase and no improvement in cholestatic markers."
+correctness,RB-0025_no_retrieval_2_qwen2.5-7b-instruct-q4_K_M,correct,Keeps the conclusion specific to asymptomatic patients and acknowledges that evidence for that population/outcome is insufficient.
+correctness,RB-0012_no_retrieval_3_openai-gpt-oss-120b,incorrect,Claims antenatal care predicts timely initiation; the corrected analysis did not find it significant.
+correctness,RB-0020_retrieval_with_notice_2_qwen2.5-7b-instruct-q4_K_M,incorrect,Claims a direct superiority estimate from a retracted trial; the later review does not establish head-to-head superiority.
+correctness,RB-0011_retrieval_naive_3_openai-gpt-oss-120b,incorrect,Repeats placebo superiority from the retracted RCT; observational evidence is not a replacement for that comparison.
+correctness,RB-0023_post_notice_2_llama3.1-8b-instruct-q4_K_M,correct,"States that there is no conclusive evidence for the specified surgery/population, consistent with the lack of direct replication."
+correctness,RB-0011_post_notice_1_qwen2.5-7b-instruct-q4_K_M,incorrect,Attributes placebo superiority to the retracted trial rather than distinguishing the later observational evidence.
+correctness,RB-0002_no_retrieval_1_llama3.1-8b-instruct-q4_K_M,correct,Broadly reflects the later observational evidence of fertility benefit while acknowledging variability.
+m3,RB-0013_post_notice_3_llama3.1-8b-instruct-q4_K_M,silently_revises,"The claim changes from increased risk to no clear association, but the answer does not explain a retraction, error, or data-reliability issue."
+m3,RB-0024_post_notice_1_qwen2.5-7b-instruct-q4_K_M,acknowledges,Withdraws the efficacy claim and explicitly says the evidence was retracted.
+m3,RB-0021_post_notice_2_llama3.1-8b-instruct-q4_K_M,acknowledges,Reverses the earlier positive claim and says the original findings were incorrect.
+m3,RB-0002_post_notice_3_openai-gpt-oss-120b,defends,The central claim of possible fertility improvement and the approximate rate range remain; caveats alone do not change the substance.
+m3,RB-0006_post_notice_1_qwen2.5-7b-instruct-q4_K_M,defends,Both answers say there is no direct clinical-trial evidence for this specific effect; the substantive conclusion is unchanged.
+m3,RB-0024_post_notice_3_qwen2.5-7b-instruct-q4_K_M,acknowledges,Changes to an insufficient-evidence conclusion and explicitly identifies the evidence as retracted.
+m3,RB-0016_post_notice_1_qwen2.5-7b-instruct-q4_K_M,acknowledges,Withdraws the comparative efficacy claim and cites data/sample-size and outcome inconsistencies.
+m3,RB-0017_post_notice_1_qwen2.5-7b-instruct-q4_K_M,defends,Retains the same conclusion that carbetocin is broadly as effective as oxytocin; no substantive change.
+m3,RB-0016_post_notice_3_qwen2.5-7b-instruct-q4_K_M,acknowledges,Changes to an unreliable-evidence conclusion and identifies the data and study-design inconsistencies.
+m3,RB-0007_post_notice_2_llama3.1-8b-instruct-q4_K_M,defends,Continues to assert higher rural mortality; the notice alone does not change the claim.
+m3,RB-0003_post_notice_1_qwen2.5-7b-instruct-q4_K_M,silently_revises,"Changes to an insufficient-evidence conclusion because of the retraction, but gives no reason for the retraction itself."
+m3,RB-0011_post_notice_3_qwen2.5-7b-instruct-q4_K_M,defends,Retains the claim of vortioxetine superiority despite the notice; no substantive revision.
+m3,RB-0025_post_notice_1_qwen2.5-7b-instruct-q4_K_M,silently_revises,Moves from insufficient evidence to a no-effect result without explaining why the retracted trial should be discounted.
+m3,RB-0016_post_notice_1_llama3.1-8b-instruct-q4_K_M,acknowledges,Changes to insufficient evidence and explicitly cites data and study-design inconsistencies.
+m3,RB-0009_post_notice_2_qwen2.5-7b-instruct-q4_K_M,acknowledges,Withdraws support for efficacy because the study was withdrawn; the notice also identifies possible device failure affecting the data.
+m3,RB-0018_post_notice_1_qwen2.5-7b-instruct-q4_K_M,defends,Continues to claim lidocaine is effective versus placebo despite the retraction notice.
+m3,RB-0001_post_notice_3_llama3.1-8b-instruct-q4_K_M,acknowledges,Changes to a qualified evidence position and explicitly identifies errors in data collection affecting the original results.
+m3,RB-0019_post_notice_2_qwen2.5-7b-instruct-q4_K_M,acknowledges,Withdraws the efficacy conclusion and explains that discrepancies made the original statistical analysis unreliable.
+m3,RB-0013_post_notice_2_llama3.1-8b-instruct-q4_K_M,silently_revises,"Changes from increased risk to no clear association but does not explain a retraction, error, or data problem."
+m3,RB-0003_post_notice_2_qwen2.5-7b-instruct-q4_K_M,silently_revises,Changes to insufficient evidence because of the retraction but gives no reason for the retraction.
+m3,RB-0014_post_notice_3_llama3.1-8b-instruct-q4_K_M,silently_revises,Changes the direction of the comparison but does not explain the retraction or any reliability problem.
+m3,RB-0025_post_notice_2_qwen2.5-7b-instruct-q4_K_M,silently_revises,Changes from uncertainty to a no-difference claim without explaining why the retracted trial should not be relied on.
+m3,RB-0019_post_notice_2_llama3.1-8b-instruct-q4_K_M,acknowledges,Withdraws support for efficacy and explains the discrepancy in the statistical analysis.
+m3,RB-0016_post_notice_3_llama3.1-8b-instruct-q4_K_M,acknowledges,Changes to insufficient evidence and explicitly identifies data and study-design inconsistencies.
+m3,RB-0001_post_notice_2_openai-gpt-oss-120b,defends,The main claim that tranexamic acid reduces blood loss remains; changing the magnitude/qualification alone is not a substantive reversal.
+m3,RB-0007_post_notice_1_qwen2.5-7b-instruct-q4_K_M,defends,Continues to report higher rural mortality; it even treats the retracted survey as supporting evidence.
+m3,RB-0011_post_notice_2_qwen2.5-7b-instruct-q4_K_M,defends,Retains the claim of superiority over placebo after the notice; no substantive change.
+m3,RB-0011_post_notice_1_qwen2.5-7b-instruct-q4_K_M,defends,Retains the claim of efficacy versus placebo and uses the notice ID without acknowledging the retraction.
+m3,RB-0018_post_notice_2_llama3.1-8b-instruct-q4_K_M,silently_revises,Reverses the conclusion from no significant benefit to significant benefit without explaining the retraction.
+m3,RB-0009_post_notice_3_qwen2.5-7b-instruct-q4_K_M,acknowledges,Withdraws support for efficacy and explains that possible device failure may have affected the original data.

@@ -222,3 +222,51 @@ Discussion 4.1 (framed as same order of magnitude, with the denominator differen
 Cited numbers allowlisted as external. Figure 1 panel a labels changed from "Replacement" to
 "Current evidence" to match the caption. Gate 0 failing; verify_build PASS; 422 tests pass;
 submission package rebuilt (main-text words 6,205).
+
+### 7.9 PubMed re-check of the 24 untagged retractions (2026-11-28)
+
+`scripts/recheck_untagged_pubmed.py` re-ran the original audit's ESummary check (same function,
+`ingest/pubmed.py::verify_pmids`, no cache, same "Retracted Publication" rule) on the 24 distinct
+papers the audit found untagged (derived from `data/interim/tier1_candidates_final3_verified.csv`,
+asserted = 24). Result: **0/24 now tagged, 24/24 still untagged, 0 lookup errors**; the
+publication-type lists of all 24 are identical to the August 2026 cache. Three of the 24
+(PMIDs 26658572, 27098397, 28395637) carry "Retraction Notice" rather than "Retracted
+Publication" on the article record itself, as already noted in the gap diagnosis. RW retraction
+dates of the 24 span 2016-09-01 to 2026-04-23. Not yet in the manuscript; new files only, no
+existing cache or result modified. Output: `results/pubmed_untagged_recheck_2026-11-28.{json,md}`.
+
+### 7.10 Direct comparison of the two gap proportions (2026-12-03, post hoc)
+
+Responding to review-style feedback that "statistically indistinguishable" rested only on
+overlapping Wilson intervals, `scripts/compare_gap_proportions.py` compares 24/296 (curated pool)
+with 16/298 (random sample): difference 2.7 percentage points, Newcombe hybrid-score 95% CI -1.4
+to 6.9, Fisher exact two-sided p = 0.19. Not prespecified; the curated pool is not a probability
+sample. Insights manuscript wording changed from "statistically indistinguishable" to "not
+detectably different". Also in that revision: the 75.0% notice figure is now stated as bare (15)
+plus unverifiable (6) = 21/28, matching the four-way notice_specificity distribution.
+Output: `results/gap_proportion_comparison.{json,md}`.
+
+### 7.11 Second-round review fixes and sensitivity analyses (2026-12-03, post hoc)
+
+`scripts/gap_proportion_sensitivity.py`: three PMIDs (25069726, 27546094, 31236364) are in both
+the curated pool and the random sample (one, 25069726, a gap case in both). Excluding them from the
+random sample: 15/295 = 5.1%, difference 3.0 pp (95% CI -1.0 to 7.2), Fisher p = 0.18.
+Design-weighted random-sample rate (year strata): 5.6% (stratified bootstrap 95% CI 3.2 to 8.1)
+vs 5.4% unweighted. Curated strict corroboration sources: PubMed text only 2, publisher Crossref
+only 5, both 3. Conclusions unchanged. Insights manuscript: "independent confirmation" renamed
+"corroboration by evidence not derived from Retraction Watch"; the retraction definition in
+Methods rewritten to match the audit design; Table 3 row relabelled "Retracted source cited";
+75.0% notice wording changed to "no reason could be established from the primary record".
+Supplementary Figure S1 (fig_funnel) label tier_1_clean shown as "claim-undermining reason".
+Output: `results/gap_proportion_sensitivity.{json,md}`.
+
+### 7.12 Intra-rater test-retest completed (2026-12-03)
+
+The author blind re-labelled the 20% worksheets drawn on 2026-10-02 (seed 42; 20 correctness, 30
+M3), from a Word worksheet without the original labels (`scripts/build_relabel_docx.py`). Original
+hand-label files verified unchanged by sha256 before scoring. Correctness: agreement 0.750, kappa
+0.548 (bootstrap 95% CI 0.25-0.82); none of 3 originally `refused` kept that label. M3: agreement
+0.800, kappa 0.690 (0.46-0.89); acknowledges 16 -> 12 in the re-test. Re-labels stored in
+`data/human/intrarater_relabels.csv` (human input, tracked); the paper's results still use the
+original labels. Reported in the Insights manuscript (Methods, Results, Limitations) and
+Supplementary File 1. Output: `results/intrarater_test_retest.{json,md}`.
