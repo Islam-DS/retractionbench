@@ -1,0 +1,89 @@
+{
+  "n_records": 298,
+  "n_without_crossref_record": 7,
+  "pubmed_tag_missing": {
+    "k": 16,
+    "n": 291,
+    "p": 0.054982817869415807,
+    "ci95_wilson": [
+      0.034123905094916945,
+      0.0874378961661834
+    ]
+  },
+  "publisher_deposit_missing": {
+    "k": 85,
+    "n": 291,
+    "p": 0.2920962199312715,
+    "ci95_wilson": [
+      0.2428299761890058,
+      0.3467799772959098
+    ]
+  },
+  "missing_both": {
+    "k": 11,
+    "n": 291,
+    "p": 0.037800687285223365,
+    "ci95_wilson": [
+      0.021236173737368923,
+      0.06640909475388974
+    ]
+  },
+  "cross_classification": {
+    "pubmed_tag_and_publisher_deposit": 201,
+    "pubmed_tag_only": 74,
+    "publisher_deposit_only": 5,
+    "neither": 11
+  },
+  "pubmed_gap_by_retraction_period": {
+    "up to 2015": {
+      "k": 8,
+      "n": 51,
+      "p": 0.1568627450980392,
+      "ci95_wilson": [
+        0.08169223220048706,
+        0.2801044677298776
+      ]
+    },
+    "2016-2020": {
+      "k": 6,
+      "n": 52,
+      "p": 0.11538461538461539,
+      "ci95_wilson": [
+        0.05396969203087296,
+        0.22971664344902112
+      ]
+    },
+    "2021-2026": {
+      "k": 2,
+      "n": 195,
+      "p": 0.010256410256410256,
+      "ci95_wilson": [
+        0.00281719866017395,
+        0.03661853505049644
+      ]
+    }
+  },
+  "frame": 29500,
+  "design_weighted_input": {
+    "estimate_pct": 5.5613119304053305,
+    "ci95_pct": [
+      3.2241032489053745,
+      8.063526291150302
+    ],
+    "unweighted_pct": 5.369127516778524,
+    "method": "stratum weights N_h/n_h by retraction year; stratified bootstrap, 10,000, seed 42"
+  },
+  "strict_scaled_to_frame": [
+    494.96644295302013,
+    212.03220959066846,
+    1140.7409873247257
+  ],
+  "gap_cases_corroborated_if_updated_by_also_read": [
+    "10796371",
+    "16625614"
+  ],
+  "of_which_already_in_broad_rule": [
+    "10796371",
+    "16625614"
+  ]
+}

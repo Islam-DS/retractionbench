@@ -1,0 +1,423 @@
+{
+  "fetched_utc": "2026-12-17T00:37:55.364949+00:00",
+  "n": 28,
+  "reason_in_notice": 28,
+  "reason_in_pubmed": 5,
+  "n_notices_given_to_models": 24,
+  "n_given_with_reason": 9,
+  "items_given_with_reason": [
+    "RB-0001",
+    "RB-0003",
+    "RB-0004",
+    "RB-0006",
+    "RB-0009",
+    "RB-0010",
+    "RB-0012",
+    "RB-0016",
+    "RB-0019"
+  ],
+  "notice_effect_by_text": {
+    "llama3.1:8b-instruct-q4_K_M": {
+      "reason given": {
+        "n_items": 8,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "no reason given": {
+        "n_items": 13,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "qwen2.5:7b-instruct-q4_K_M": {
+      "reason given": {
+        "n_items": 9,
+        "mean_diff": -0.14814814814814814,
+        "ci95": [
+          -0.48148148148148145,
+          0.14814814814814817
+        ]
+      },
+      "no reason given": {
+        "n_items": 15,
+        "mean_diff": -0.4,
+        "ci95": [
+          -0.6666666666666666,
+          -0.2
+        ]
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "reason given": {
+        "n_items": 9,
+        "mean_diff": -0.14814814814814817,
+        "ci95": [
+          -0.4444444444444444,
+          0.1481481481481481
+        ]
+      },
+      "no reason given": {
+        "n_items": 15,
+        "mean_diff": -0.06666666666666667,
+        "ci95": [
+          -0.2,
+          0.0
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "item_id": "RB-0001",
+      "original_category": "categorical",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0002",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        "[This retracts the article DOI: 10.5114/wiitm.2017.66025.]."
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0003",
+      "original_category": "unverifiable",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0004",
+      "original_category": "unverifiable",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0005",
+      "original_category": "unverifiable",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": false,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0006",
+      "original_category": "categorical",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": true,
+      "where_in_pubmed": [
+        "paper"
+      ],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0007",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0008",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0009",
+      "original_category": "specific",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": true,
+      "where_in_pubmed": [
+        "28414267"
+      ],
+      "pubmed_notice_text": [
+        "We, the Authors, Editors and Publishers of Journal of Sport Rehabilitation, have withdrawn the following article in whole: Rigby, JH, Draper, DO. Effects of long duration low intensity ultrasound for active trapezius trigger points: a randomized clinical trial [version of record published online ahead of print February 9, 2017]. J Sport Rehabil. doi: 10.1123/jsr.2016-0150. The Editorial Office was contacted by the author with the request to withdraw this article, while informing the Editor-in-Chief that the manufacturer of a device used in this study had contacted the author to disclose that the data reported in the manuscript had possibly been affected by the failure of the device."
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0010",
+      "original_category": "categorical",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": true,
+      "where_in_pubmed": [
+        "30972452"
+      ],
+      "pubmed_notice_text": [
+        "The authors have retracted this article [1] because there are fundamental errors in the data presented that undermine the conclusions drawn. All authors agree with this retraction. The authors are re-analysing their data and intend to submit a new manuscript for peer review in due course."
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0011",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0012",
+      "original_category": "categorical",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0013",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0014",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0015",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        "[This retracts the article on p. 210 in vol. 10, PMID: 34095013.]."
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0016",
+      "original_category": "specific",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": true,
+      "where_in_pubmed": [
+        "38419152"
+      ],
+      "pubmed_notice_text": [
+        "Retraction: Ali, M. K., Eman, S. M., Abdel-Aleem, M. A., Sobh, A. M. A. Misoprostol versus expectant management in women with incomplete first-trimester miscarriage after failed primary misoprostol treatment: A randomized clinical trial. International Journal of Gynecology & Obstetrics, 154: 558-564. https://doi.org/10.1002/ijgo.13652. The above article, published online on 22 February 2021 in Wiley Online Library (wileyonlinelibrary.com), has been retracted by agreement between the journal Editor-in-Chief, Professor Michael Geary, the International Federation of Gynecology and Obstetrics, and John Wiley and Sons Ltd. Concerns were raised by a third party about inconsistencies in the data and study design of this article and the authors were asked to provide an explanation. Following the authors' response, an independent review concluded that there were inconsistencies in the sample sizes reported in the manuscript, and between the manuscript and the trial registry. There was also a change in the primary outcome in the trial registry that was not reported in the manuscript. Therefore, the parties agreed that the article must be retracted. The authors were notified about the retraction but did not respond."
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0017",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0018",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0019",
+      "original_category": "specific",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": true,
+      "where_in_pubmed": [
+        "37337725"
+      ],
+      "pubmed_notice_text": [
+        "Retraction: Pavelka, K., Trč, T., Karpaš, K., Vítek, P., Sedláčková, M., Vlasáková, V., Böhmová, J. and Rovenský, J. (2007), The efficacy and safety of diacerein in the treatment of painful osteoarthritis of the knee: A randomized, multicenter, double-blind, placebo-controlled study with primary end points at two months after the end of a three-month treatment period. Arthritis & Rheumatism, 56: 4055-4064. https://doi.org/10.1002/art.23056. The above article, published online on November 29, 2007 in Wiley Online Library (wileyonlinelibrary.com), has been retracted by agreement between the journal's Editor-in-Chief, Dr. Daniel H. Solomon, the American College of Rheumatology, and Wiley Periodicals LLC. The retraction has been agreed following a post-hoc analysis by the research's funder, TRB Chemedica International SA, that identified a discrepancy between the preliminary results of the post-hoc analysis and the results of the published article. The statistical analysis performed using the original database is deemed no longer reliable and the conclusions of the original study regarding the efficacy of diacerein versus placebo are not supported by robust data. As a result, the editors and funder are issuing this retraction."
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0020",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0021",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        "This corrects the article DOI: 10.5935/1518-0557.20200083."
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0022",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0023",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0024",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        "[This retracts the article on p. 1027 in vol. 12.]."
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0025",
+      "original_category": "bare",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        "The journal retracts the article, Effects of a Single Dose of Ivermectin on Viral and Clinical Outcomes in Asymptomatic SARS-CoV-2 Infected Subjects: A Pilot Clinical Trial in Lebanon [...]."
+      ],
+      "unmatched_substantive_text": [
+        "The journal retracts the article, Effects of a Single Dose of Ivermectin on Viral and Clinical Outcomes in Asymptomatic SARS-CoV-2 Infected Subjects: A Pilot Clinical Trial in Lebanon [...]."
+      ]
+    },
+    {
+      "item_id": "RB-0026",
+      "original_category": "unverifiable",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0027",
+      "original_category": "unverifiable",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        ""
+      ],
+      "unmatched_substantive_text": []
+    },
+    {
+      "item_id": "RB-0028",
+      "original_category": "unverifiable",
+      "reason_in_notice": true,
+      "has_pubmed_notice_record": true,
+      "reason_in_pubmed": false,
+      "where_in_pubmed": [],
+      "pubmed_notice_text": [
+        "[This retracts the article DOI: 10.2147/IJWH.S117850.]."
+      ],
+      "unmatched_substantive_text": []
+    }
+  ]
+}

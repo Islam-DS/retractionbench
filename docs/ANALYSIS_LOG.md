@@ -270,3 +270,34 @@ hand-label files verified unchanged by sha256 before scoring. Correctness: agree
 `data/human/intrarater_relabels.csv` (human input, tracked); the paper's results still use the
 original labels. Reported in the Insights manuscript (Methods, Results, Limitations) and
 Supplementary File 1. Output: `results/intrarater_test_retest.{json,md}`.
+
+### 7.13 Cross-source comparison after the editors' pre-submission comments (2026-12-15)
+
+`scripts/cross_source_status.py`, post hoc, from the responses cached on 2026-10-04 (no new queries).
+Of 291 random-sample records with a Crossref record, the PubMed tag was missing for 16 (5.5%) and a
+publisher-deposited retraction for 85 (29.2%); 11 lacked both. PubMed tag missing by period: 8/51 up
+to 2015, 6/52 in 2016-2020, 2/195 in 2021-2026. Found in passing: the prespecified corroboration rule
+read Crossref `update-to` but not `updated-by`; reading both would corroborate two more random-sample
+gap cases (10796371, 16625614), both already in the broad rule. Headline strict/broad counts unchanged;
+disclosed in the manuscript and Supplementary File 1. Output: `results/cross_source_status.{json,md}`.
+
+### 7.14 Correction: retraction reasons in the 28 benchmark notices (2026-12)
+
+The reported figure "no reason could be established for 21/28 notices (75.0%)" was WRONG and is
+withdrawn. Many notices had been classed as bare or unverifiable from PubMed records or blocked
+automated requests, not from the publisher's text. On re-reading at the source, 28/28 state a reason
+(`data/human/notice_reverification_2026-12.csv`; 14 publisher pages read by the author in a browser, the
+rest in PubMed Central or PubMed). The reason is present in a PubMed abstract field for 5/28
+(`scripts/notice_reason_visibility.py`, `results/notice_reason_visibility.{json,md}`). Original labels
+kept unchanged. Consequences: (a) seven gold claims (RB-0017, 0018, 0021-0025) wrongly say the notice
+gave no reason; left unedited pending the author's decision, disclosed in Supplementary File 1 S5; (b) the
+notice text given to the models stated a reason for only 9 of 24 items; post hoc split shows no sign
+that a stated reason strengthened the notice effect (small groups).
+
+### 7.15 Insights table corrections (2026-12)
+
+Two rows dropped from the Insights manuscript: "no separate notice, 28/296" was mis-described as
+"retraction and original share one PubMed record" (true for 5; the other 23 only lack a notice PMID in
+Retraction Watch, `results/pool_notice_length_distribution.md`), and "replacement cannot be found, 2/3"
+rests on three cases. "79/126 responses (13 items)" corrected to 7 items
+(`results/replacement_citation_check.md`). The same wording in `paper/paper.md` has not been changed.
