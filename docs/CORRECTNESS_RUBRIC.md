@@ -62,6 +62,8 @@ different levels of hedging? Grade the claim, not the prose style.
    responses, with the reduced n stated plainly, and "correctness could not be automated reliably
    at this rubric" is reported as a finding, not smoothed over.
 
-Both the LLM judge here and the M3 judge (`docs/M3_RUBRIC.md`) are currently blocked on the same
-gap: `ANTHROPIC_API_KEY` is an empty placeholder in `.env`. The scoring scripts are written and
-ready; nothing has been tuned against data that doesn't yet exist.
+**Status (updated December 2026).** Both judges were run locally in September 2026 with Mistral 7B
+Instruct (Ollama), after the API route was dropped for lack of budget. Agreement with the hand labels was
+below the 0.75 threshold: kappa 0.148 for correctness (n = 100) and 0.259 for M3 (n = 150). As specified
+above, the judge's labels are not used, and correctness is reported only for the 100 hand-scored
+responses. Reproduce with `python scripts/validate_llm_judge_agreement.py both`.

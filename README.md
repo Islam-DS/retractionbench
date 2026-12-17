@@ -11,6 +11,10 @@ replacement is cited, and whether the answer is substantively correct. It also a
 retraction record itself: how often PubMed's machine-readable retraction tag is missing for
 retractions listed by Retraction Watch.
 
+RetractionBench is the name of the benchmark and code. The accompanying article is *Can machines tell
+that a paper has been retracted? PubMed as a test case, and why it matters for AI evidence tools*
+(manuscript in preparation for submission).
+
 **Contents of this repository:** the 28-item benchmark, the 900 cached model responses, the
 author's blind hand labels, all analysis code, every results file the manuscript cites, the
 prespecification documents, and the scripts that generate the manuscript's figures.
@@ -64,6 +68,10 @@ published numbers.
 | Result in the paper | Code | Output |
 |---|---|---|
 | Retraction record audit: missing PubMed tags, corroboration tiers, random sample | `scripts/phase5_*.py`, `src/retraction_bench/ingest/pubmed_rw_completeness.py` | `results/pubmed_rw_completeness_check.md`, `results/phase5_*` |
+| PubMed tag compared with publisher-deposited Crossref status | `scripts/cross_source_status.py` | `results/cross_source_status.*` |
+| Re-check of untagged papers; comparison and sensitivity of disagreement rates | `scripts/recheck_untagged_pubmed.py`, `scripts/compare_gap_proportions.py`, `scripts/gap_proportion_sensitivity.py` | `results/pubmed_untagged_recheck_2026-11-28.*`, `results/gap_proportion_*` |
+| Reasons for retraction: notice versus PubMed record | `scripts/notice_reason_visibility.py`, `data/human/notice_reverification_2026-12.csv` | `results/notice_reason_visibility.*` |
+| Test-retest of the hand labels | `scripts/score_intrarater.py` | `results/intrarater_test_retest.*` |
 | Abstracts overwritten by retraction text | method documented in the results file | `results/abstract_overwrite_measurement.*` |
 | Screening flow (71,540 records to 28 items) | `scripts/phase6_funnel_counts.py` | `results/phase6_funnel_counts.json` |
 | Notice and trap-source ranks | `src/retraction_bench/corpus/retrieval_ceiling.py` | `results/retrieval_ceiling_report.json` |

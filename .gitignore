@@ -13,6 +13,7 @@ data/interim/eval/*
 !data/interim/eval/correctness_labeling_key.json
 !data/interim/eval/m3_labeling_key.json
 !data/interim/eval/intrarater_*.json
+!data/interim/eval/*_llm_judge_results.jsonl
 !data/interim/eval/intrarater_worksheet_*.csv
 !data/interim/phase5_part_b_raw_responses_v2.jsonl
 !data/interim/phase5_scaled_sample.json
